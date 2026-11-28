@@ -1,0 +1,8 @@
+{
+  "name": "Senior Biometric Scanner",
+  "description": "Biometric and fingerprint scanning assistant with senior-friendly voice guidance and auto-enhancement.",
+  "requestFramePermissions": [
+    "android.permission.CAMERA"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Senior Biometric Scanner</string>
+    <string name="app_subtitle">Assisted 500 DPI Fingerprints</string>
+    <string name="accessibility_camera_preview">Live biometric scanner camera preview</string>
+    <string name="scan_hand_guide">Place hand flat inside the guide</string>
+    <string name="scan_finger_guide">Rest fingertip inside the circle</string>
+    <string name="steady_indicator">Steady</string>
+    <string name="hold_still_indicator">Hold Still</string>
+    <string name="lighting_good">Good Light</string>
+    <string name="lighting_low">Low Light</string>
+    <string name="tap_to_capture">Take Scan Now (One Tap)</string>
+    <string name="auto_capture_active">Holding steady… capturing automatically</string>
+    <string name="assisted_recovery_label">Assisted Ridge Recovery</string>
+    <string name="tab_scanner">1. Scanner</string>
+    <string name="tab_official_card">2. Official Card</string>
+    <string name="voice_on">Voice On</string>
+    <string name="voice_off">Voice Off</string>
+    <string name="contrast_daylight">Daylight</string>
+    <string name="contrast_night">Dark</string>
+    <string name="help_guide">Guide</string>
+    <string name="privacy_shield_title">Local Privacy Shield Active</string>
+    <string name="privacy_shield_body">All fingerprint enhancement and card formatting happen 100% on your phone. Nothing is sent to the cloud.</string>
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_desc">To scan your fingerprints comfortably, please allow camera access. You can also try Assisted Ridge Recovery anytime.</string>
+    <string name="allow_camera_button">Allow Camera Access</string>
+</resources>
